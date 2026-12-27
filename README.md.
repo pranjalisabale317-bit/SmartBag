@@ -1,0 +1,120 @@
+# 🎒 SmartBag – IoT-Based Smart Bag Management System
+
+## 📌 Project Overview
+
+SmartBag is an IoT-based smart bag management system designed to help users manage and track their essential belongings.
+
+The project uses ESP32, RFID technology, and Django to detect items, monitor bag status, identify missing belongings, and organize daily routines.
+
+## 🚀 Features
+
+- User Registration and Login
+- SmartBag Dashboard
+- RFID-Based Item Detection
+- Missing Item Detection
+- ESP32 Hardware Connectivity
+- Battery Status Monitoring
+- Activity History
+- Daily Routine Planner
+- SMS Notification Support
+- Progressive Web App (PWA) Support
+
+## 🛠️ Technologies Used
+
+### Software
+- Python
+- Django
+- HTML
+- CSS
+- JavaScript
+- SQLite
+
+### Hardware
+- ESP32
+- RFID Reader
+- RFID Tags
+
+## 📂 Project Structure
+
+```text
+SmartBag/
+├── bagapp/
+├── store/
+├── templates/
+├── static/
+├── SmartBag/
+├── manage.py
+└── README.md
+```
+
+## ⚙️ Installation and Setup
+
+### 1. Clone the repository
+
+```bash
+git clone YOUR_GITHUB_REPOSITORY_URL
+```
+
+### 2. Open the project folder
+
+```bash
+cd SmartBag
+```
+
+### 3. Install dependencies
+
+```bash
+pip install -r requirements.txt
+```
+
+### 4. Run database migrations
+
+```bash
+python manage.py migrate
+```
+
+### 5. Start the Django development server
+
+```bash
+python manage.py runserver
+```
+
+### 6. Open the application
+
+Visit:
+
+```text
+http://127.0.0.1:8000/
+```
+
+## 🔌 Hardware Integration
+
+The SmartBag system uses ESP32 and RFID technology to detect items placed inside the bag.
+
+The ESP32 communicates with the Django backend to send device information and detected-item data.
+
+## 📸 Screenshots
+
+Project screenshots will be added here.
+
+## 🔮 Future Enhancements
+
+- Real-time item tracking improvements
+- Push notifications
+- Improved battery monitoring
+- Cloud database integration
+- Mobile application integration
+
+## 👨‍💻 Project Information
+
+**Project Name:** SmartBag
+
+**Project Type:** IoT-Based Web Application
+
+**Backend:** Django (Python)
+
+**Hardware:** ESP32 and RFID
+
+---
+
+⭐ If you find this project interesting, feel free to explore the repository!
